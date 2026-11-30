@@ -1,0 +1,6 @@
+# Evidência: os relatórios do PIT e os arquivos de integridade são guardados byte a byte,
+# sem conversão de fim de linha, para que as somas MD5 de integridade/ continuem válidas no checkout.
+relatorios-pit/** -text
+dados/analise-original/** -text
+integridade/** -text
+docs/logs/** -text

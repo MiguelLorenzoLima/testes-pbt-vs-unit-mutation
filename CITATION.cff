@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "Se você usar este pacote de replicação, cite o artigo conforme os metadados abaixo."
+title: "Pacote de replicação: Property-Based Testing versus testes unitários tradicionais na qualidade de classes orientadas a objetos"
+type: dataset
+license: Apache-2.0
+repository-code: "https://github.com/MiguelLorenzoLima/pbt-vs-unit-mutation-testing"
+date-released: 2026-11-27
+keywords:
+  - property-based testing
+  - teste de mutação
+  - PIT
+  - QuickTheories
+  - testes unitários
+  - Apache Commons
+authors:
+  - given-names: Carlos Daniel Albino
+    family-names: Fortunato
+    affiliation: Faculdade Senac Joinville
+  - given-names: Kaue
+    family-names: Borges
+    affiliation: Faculdade Senac Joinville
+  - given-names: Matheus da Luz de
+    family-names: Andrade
+    affiliation: Faculdade Senac Joinville
+  - given-names: Miguel Lorenzo Lima
+    family-names: Barater
+    affiliation: Faculdade Senac Joinville
+preferred-citation:
+  type: article
+  title: "Property-Based Testing versus testes unitários tradicionais na qualidade de classes orientadas a objetos: uma avaliação empírica por teste de mutação"
+  year: 2026
+  institution:
+    name: Faculdade Senac Joinville
+    city: Joinville
+    region: SC
+    country: BR
+  notes: "Artigo de graduação, curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas."
+  authors:
+    - given-names: Carlos Daniel Albino
+      family-names: Fortunato
+    - given-names: Kaue
+      family-names: Borges
+    - given-names: Matheus da Luz de
+      family-names: Andrade
+    - given-names: Miguel Lorenzo Lima
+      family-names: Barater

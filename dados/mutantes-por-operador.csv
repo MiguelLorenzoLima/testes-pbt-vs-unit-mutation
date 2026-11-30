@@ -1,0 +1,13 @@
+familia,mutador,mutantes,killed_A,ms_A,killed_B_s1,ms_B_s1
+Aritmético,MathMutator,100,81,81.0,77,77.0
+Fronteira de condição,ConditionalsBoundaryMutator,53,21,39.62,16,30.19
+Incremento,IncrementsMutator,4,3,75.0,3,75.0
+Inversão de sinal,InvertNegsMutator,16,12,75.0,11,68.75
+Remoção de chamada,VoidMethodCallMutator,6,5,83.33,5,83.33
+Remoção de condicional,RemoveConditionalMutator_EQUAL_ELSE,109,88,80.73,65,59.63
+Remoção de condicional,RemoveConditionalMutator_ORDER_ELSE,53,43,81.13,35,66.04
+Valor de retorno,returns.BooleanFalseReturnValsMutator,6,6,100.0,6,100.0
+Valor de retorno,returns.BooleanTrueReturnValsMutator,30,25,83.33,26,86.67
+Valor de retorno,returns.EmptyObjectReturnValsMutator,7,7,100.0,7,100.0
+Valor de retorno,returns.NullReturnValsMutator,53,52,98.11,48,90.57
+Valor de retorno,returns.PrimitiveReturnsMutator,39,33,84.62,35,89.74

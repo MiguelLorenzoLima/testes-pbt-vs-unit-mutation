@@ -1,0 +1,77 @@
+classe,classe_mutada,metodo,linha,operador,descricao,morto_por,status_A,status_B_s1,causa
+Fraction,Fraction,addAndCheck,105,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,addAndCheck,105,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,189,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,214,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,217,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,220,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,229,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,229,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,266,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getFraction,278,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/math/Fraction::getFraction,B,NO_COVERAGE,KILLED,a classificar
+Fraction,Fraction,getReducedFraction,300,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getReducedFraction,307,MathMutator,Replaced bitwise AND with OR,A,KILLED,NO_COVERAGE,a classificar
+Fraction,Fraction,getReducedFraction,307,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,getReducedFraction,307,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,NO_COVERAGE,a classificar
+Fraction,Fraction,getReducedFraction,308,MathMutator,Replaced integer division with multiplication,A,KILLED,NO_COVERAGE,a classificar
+Fraction,Fraction,getReducedFraction,309,MathMutator,Replaced integer division with multiplication,A,KILLED,NO_COVERAGE,a classificar
+Fraction,Fraction,getReducedFraction,312,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,greatestCommonDivisor,360,MathMutator,Replaced integer division with multiplication,B,TIMED_OUT,KILLED,a classificar
+Fraction,Fraction,greatestCommonDivisor,369,MathMutator,Replaced bitwise AND with OR,A,KILLED,TIMED_OUT,a classificar
+Fraction,Fraction,greatestCommonDivisor,369,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,TIMED_OUT,a classificar
+Fraction,Fraction,mulAndCheck,403,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,mulAndCheck,403,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,mulAndCheck,403,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,mulPosAndCheck,421,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,subAndCheck,438,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,addSub,553,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,addSub,553,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,hashCode,704,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,hashCode,706,MathMutator,Replaced integer multiplication with division,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,hashCode,708,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/lang3/math/Fraction::hashCode,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,invert,735,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,negate,787,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,pow,813,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,pow,814,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/math/Fraction::pow,A,KILLED,NO_COVERAGE,a classificar
+Fraction,Fraction,reduce,835,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,reduce,836,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,reduce,839,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,870,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,872,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,874,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,876,InvertNegsMutator,removed negation,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,876,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,876,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,SURVIVED,a classificar
+Fraction,Fraction,toProperString,882,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Range,Range,between,80,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/Range::between,A,KILLED,NO_COVERAGE,a classificar
+Range,Range,between,104,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/Range::between,A,KILLED,NO_COVERAGE,a classificar
+Range,Range,is,121,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/Range::is,A,KILLED,NO_COVERAGE,a classificar
+Range,Range,is,139,returns.NullReturnValsMutator,replaced return value with null for org/apache/commons/lang3/Range::is,A,KILLED,NO_COVERAGE,a classificar
+Range,Range,equals,305,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,B,SURVIVED,KILLED,a classificar
+Range,Range,equals,306,returns.BooleanTrueReturnValsMutator,replaced boolean return with true for org/apache/commons/lang3/Range::equals,B,NO_COVERAGE,KILLED,a classificar
+Range,Range,hashCode,386,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Range,Range,hashCode,393,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/lang3/Range::hashCode,A,KILLED,SURVIVED,a classificar
+Range,Range,intersectionWith,411,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,B,SURVIVED,KILLED,a classificar
+Range,Range,intersectionWith,412,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,B,SURVIVED,KILLED,a classificar
+Range,Range,isEndedBy,481,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Range,Range,isEndedBy,482,returns.BooleanTrueReturnValsMutator,replaced boolean return with true for org/apache/commons/lang3/Range::isEndedBy,A,KILLED,NO_COVERAGE,a classificar
+Range,Range,isNaturalOrdering,496,returns.BooleanTrueReturnValsMutator,replaced boolean return with true for org/apache/commons/lang3/Range::isNaturalOrdering,B,SURVIVED,KILLED,a classificar
+Range,Range,isStartedBy,527,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+Range,Range,isStartedBy,528,returns.BooleanTrueReturnValsMutator,replaced boolean return with true for org/apache/commons/lang3/Range::isStartedBy,A,KILLED,NO_COVERAGE,a classificar
+MutableInt,MutableInt,decrementAndGet,155,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/lang3/mutable/MutableInt::decrementAndGet,B,SURVIVED,KILLED,a classificar
+MutableInt,MutableInt,getAndAdd,205,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/lang3/mutable/MutableInt::getAndAdd,B,SURVIVED,KILLED,a classificar
+MutableInt,MutableInt,getAndAdd,220,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/lang3/mutable/MutableInt::getAndAdd,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,readObject,144,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,TIMED_OUT,a classificar
+CircularFifoQueue,CircularFifoQueue,readObject,145,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,TIMED_OUT,a classificar
+CircularFifoQueue,CircularFifoQueue,size,162,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,size,163,MathMutator,Replaced integer subtraction with addition,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,isFull,193,returns.BooleanTrueReturnValsMutator,replaced boolean return with true for org/apache/commons/collections4/queue/CircularFifoQueue::isFull,B,NO_COVERAGE,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,maxSize,214,returns.PrimitiveReturnsMutator,replaced int return with 0 for org/apache/commons/collections4/queue/CircularFifoQueue::maxSize,B,NO_COVERAGE,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,add,238,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,add,246,MathMutator,Replaced integer addition with subtraction,A,KILLED,TIMED_OUT,a classificar
+CircularFifoQueue,CircularFifoQueue,add,248,ConditionalsBoundaryMutator,changed conditional boundary,A,KILLED,TIMED_OUT,a classificar
+CircularFifoQueue,CircularFifoQueue,add,248,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,A,KILLED,TIMED_OUT,a classificar
+CircularFifoQueue,CircularFifoQueue,get,268,ConditionalsBoundaryMutator,changed conditional boundary,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue,get,268,RemoveConditionalMutator_ORDER_ELSE,removed conditional - replaced comparison check with false,B,SURVIVED,KILLED,a classificar
+CircularFifoQueue,CircularFifoQueue$1,next,384,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar
+CircularFifoQueue,CircularFifoQueue$1,remove,395,RemoveConditionalMutator_EQUAL_ELSE,removed conditional - replaced equality check with false,A,KILLED,SURVIVED,a classificar

@@ -1,0 +1,36 @@
+# Build e saídas do Maven/PIT
+target/
+*.class
+*.jar
+!**/maven-wrapper.jar
+
+# Projetos clonados do Apache Commons e saídas de novas execuções (não fazem parte deste repositório)
+projetos/
+resultados/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.metadata/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Credenciais e configuração local
+.env
+*.env
+*.pem
+*.key
+settings.xml

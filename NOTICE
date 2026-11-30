@@ -1,0 +1,15 @@
+Pacote de replicação – Property-Based Testing versus testes unitários tradicionais
+Copyright 2026 Carlos Daniel Albino Fortunato, Kaue Borges, Matheus da Luz de Andrade,
+Miguel Lorenzo Lima Barater
+
+Este repositório contém material derivado de projetos da Apache Software Foundation
+(https://www.apache.org/):
+  - Apache Commons Lang 3.14.0 (commit c8774fa74adbbbcd4e5f915ab6bc3aa10d877419)
+  - Apache Commons Collections 4.4 (commit cab58b3a8093a2f6b84f12783a3fb358747310f7)
+
+O código-fonte desses projetos não é redistribuído. Os únicos trechos derivados são:
+  - config/commons-lang/pom.xml e config/commons-collections/pom.xml, que são os pom.xml
+    originais com as inserções descritas em config/ajustar_pom.py;
+  - as páginas HTML dos relatórios do PIT (relatorios-pit/**/html/), que mostram o código das
+    classes mutadas, linha a linha, como evidência das execuções.
+Esse material está sob a Apache License, Version 2.0 (ver LICENSE).
