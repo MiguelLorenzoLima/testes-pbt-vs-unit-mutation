@@ -3,7 +3,7 @@ message: "Se você usar este pacote de replicação, cite o artigo conforme os m
 title: "Pacote de replicação: Property-Based Testing versus testes unitários tradicionais na qualidade de classes orientadas a objetos"
 type: dataset
 license: Apache-2.0
-repository-code: "https://github.com/MiguelLorenzoLima/pbt-vs-unit-mutation-testing"
+repository-code: "https://github.com/MiguelLorenzoLima/testes-pbt-vs-unit-mutation"
 date-released: 2026-11-27
 keywords:
   - property-based testing

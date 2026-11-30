@@ -1,4 +1,4 @@
-md5,caminho_original,caminho_no_repositorio,md5_confere
+md5,caminho_original,caminho_no_repositorio,situacao
 eed760dfd5b5decf2757d10116ccadae,resultados/CircularFifoQueue/A_s0_t0.xml,relatorios-pit/CircularFifoQueue/A/A_s0_t0.xml,sim
 94581efea54b08308c482431a5482488,resultados/CircularFifoQueue/B_s1_t10.xml,relatorios-pit/CircularFifoQueue/B-seed01-10/B_s1_t10.xml,sim
 04e67ddd65bf81043b03fef483ff6ea0,resultados/CircularFifoQueue/B_s1_t100.xml,relatorios-pit/CircularFifoQueue/B-seed01-100/B_s1_t100.xml,sim
@@ -50,8 +50,8 @@ bb67127d4b512f88b9b40516ade86e2a,resultados/Fraction/html_A/mutations.csv,relato
 bab5d8226199ddfa10661eb1d5e77290,resultados/Fraction/html_A/mutations.xml,relatorios-pit/Fraction/A/html/mutations.xml,sim
 9ee3ff273044586a649e6e26f78ee55e,resultados/Fraction/html_A/org.apache.commons.lang3.math/Fraction.java.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.math/Fraction.java.html,sim
 1318b1e85b622d36c8db4d43233ba719,resultados/Fraction/html_A/org.apache.commons.lang3.math/index.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.math/index.html,sim
-ee8c2dc0f597405f22707075616860ca,resultados/Fraction/html_A/org.apache.commons.lang3.mutable/index.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/index.html,sim
-9372b7bc51a286843ab6a32734f02615,resultados/Fraction/html_A/org.apache.commons.lang3.mutable/MutableInt.java.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/MutableInt.java.html,sim
+ee8c2dc0f597405f22707075616860ca,resultados/Fraction/html_A/org.apache.commons.lang3.mutable/index.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/index.html,removido intencionalmente
+9372b7bc51a286843ab6a32734f02615,resultados/Fraction/html_A/org.apache.commons.lang3.mutable/MutableInt.java.html,relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/MutableInt.java.html,removido intencionalmente
 9e8e64902372e61664fa5dec43de2166,resultados/Fraction/html_A/style.css,relatorios-pit/Fraction/A/html/style.css,sim
 d7ed07980fb2fabccbd1af1b51ce8c23,resultados/Fraction/html_B/index.html,relatorios-pit/Fraction/B-seed01-1000/html/index.html,sim
 1ec79616aaecf386f36966c114ba0b3a,resultados/Fraction/html_B/mutations.csv,relatorios-pit/Fraction/B-seed01-1000/html/mutations.csv,sim

@@ -1,13 +1,16 @@
 # Integridade dos relatórios
 
 - `md5-antes.txt`: MD5 dos 163 arquivos de `resultados/` como vieram em `entrega_resultados.zip`
-  (MD5 do zip: `cc06197ef89687e968633a7417d5007b`), antes da reorganização. O conteúdo extraído no
-  repositório foi comparado com o zip original e é idêntico.
-- `md5-depois.txt`: MD5 dos mesmos arquivos nos caminhos atuais (`relatorios-pit/` e `dados/analise-original/`).
-  Para conferir, rode na raiz: `md5sum -c integridade/md5-depois.txt`.
-- `mapeamento.csv`: caminho original → caminho no repositório, com o MD5 e a conferência (`sim` em todos os 163).
+  (MD5 do zip: `cc06197ef89687e968633a7417d5007b`), antes da reorganização. Na comparação inicial,
+  o conteúdo extraído foi idêntico ao ZIP; duas páginas HTML foram removidas posteriormente, como
+  documentado em `mapeamento.csv`.
+- `md5-depois.txt`: MD5 dos 161 arquivos preservados nos caminhos atuais (`relatorios-pit/` e
+  `dados/analise-original/`). Para conferir, rode na raiz: `md5sum -c integridade/md5-depois.txt`.
+- `mapeamento.csv`: caminho original → caminho no repositório, com MD5 e situação. Há 161 arquivos
+  preservados (`sim`) e duas páginas HTML obsoletas removidas intencionalmente.
 
-Os arquivos foram só movidos, e as pastas, renomeadas. Nenhum relatório do PIT teve o conteúdo alterado.
+Os arquivos preservados foram só movidos, e as pastas, renomeadas. As duas páginas HTML removidas
+eram uma página `MutableInt` excedente e seu índice local em `Fraction/A`; os XMLs não foram alterados.
 O `.gitattributes` desliga a conversão de fim de linha nessas pastas para que as somas continuem válidas
 depois de um checkout no Windows.
 

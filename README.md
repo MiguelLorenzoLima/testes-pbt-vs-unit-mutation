@@ -18,7 +18,7 @@ As suítes foram comparadas sobre o mesmo universo de **476 mutantes**, distribu
 - [`relatorios-pit/`](relatorios-pit/): relatórios brutos do PIT, organizados por classe e tratamento. `A`, `B` e `C` identificam os tratamentos; os nomes de `B` também indicam semente e número de exemplos.
 - [`dados/mutation-score.csv`](dados/mutation-score.csv): escores por classe e execução.
 - [`dados/mutantes-por-operador.csv`](dados/mutantes-por-operador.csv): resultados por família e mutador, usando as categorias da Tabela 2 do artigo.
-- [`dados/mutantes-exclusivos.csv`](dados/mutantes-exclusivos.csv): mutantes detectados exclusivamente por A ou B.
+- [`dados/mutantes-exclusivos.csv`](dados/mutantes-exclusivos.csv): mutantes detectados exclusivamente por A ou B, classificados nas causas da Tabela 3 do artigo.
 - [`dados/verificacoes.md`](dados/verificacoes.md): verificações dos dados consolidados.
 
 Os relatórios PIT apresentam o resultado de cada mutante:

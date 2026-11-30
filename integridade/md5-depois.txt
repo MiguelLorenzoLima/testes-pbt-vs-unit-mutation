@@ -41,8 +41,6 @@ bb67127d4b512f88b9b40516ade86e2a  relatorios-pit/Fraction/A/html/mutations.csv
 bab5d8226199ddfa10661eb1d5e77290  relatorios-pit/Fraction/A/html/mutations.xml
 9ee3ff273044586a649e6e26f78ee55e  relatorios-pit/Fraction/A/html/org.apache.commons.lang3.math/Fraction.java.html
 1318b1e85b622d36c8db4d43233ba719  relatorios-pit/Fraction/A/html/org.apache.commons.lang3.math/index.html
-ee8c2dc0f597405f22707075616860ca  relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/index.html
-9372b7bc51a286843ab6a32734f02615  relatorios-pit/Fraction/A/html/org.apache.commons.lang3.mutable/MutableInt.java.html
 9e8e64902372e61664fa5dec43de2166  relatorios-pit/Fraction/A/html/style.css
 1728682b648934e8cd7e3c6fdba34ebe  relatorios-pit/Fraction/B-seed01-10/B_s1_t10.xml
 da12baa7feac74e5882db8694baf0c92  relatorios-pit/Fraction/B-seed01-100/B_s1_t100.xml

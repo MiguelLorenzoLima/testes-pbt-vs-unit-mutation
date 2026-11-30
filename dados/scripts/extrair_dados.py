@@ -9,6 +9,7 @@ e grava em dados/:
   - mutantes-exclusivos.csv     mutantes mortos só por A ou só por B semente 1
   - verificacoes.md             universo de mutantes, totais e pontos de conferência
 Métrica principal: só KILLED conta como morto. Sensibilidade: KILLED + TIMED_OUT.
+As causas dos mutantes exclusivos seguem as categorias da Tabela 3 do artigo e são validadas por contagem.
 Somente biblioteca padrão do Python 3.8+. Os relatórios do PIT são apenas lidos.
 """
 import csv
@@ -36,6 +37,17 @@ FAMILIAS = {
     "returns": "Valor de retorno",
     "voidmethodcall": "Remoção de chamada",
 }
+CAUSAS_TABELA_3 = {
+    "Valores extremos fora do domínio gerado": 22,
+    "Asserção exata que a propriedade não faz": 15,
+    "Entradas inválidas, nulas ou uso indevido não gerados": 11,
+    "Detectados por B apenas como TIMED_OUT": 7,
+    "Métodos não exercitados por B": 4,
+    "Valores de retorno não verificados por A": 6,
+    "Combinações não enumeradas por A": 5,
+    "Estado e índices do buffer circular": 4,
+    "Caminhos não cobertos ou com tempo esgotado em A": 2,
+}
 
 
 def familia(mutador):
@@ -44,6 +56,60 @@ def familia(mutador):
         if chave in nome:
             return rotulo
     return "Outros"
+
+
+def causa_exclusivo(mutante, morto_por, status_a, status_b):
+    classe = mutante["classe"].rsplit(".", 1)[-1]
+    metodo = mutante["metodo"]
+    linha = mutante["linha"]
+
+    if morto_por == "A":
+        if status_b == "TIMED_OUT":
+            return "Detectados por B apenas como TIMED_OUT"
+        if classe == "Range" and metodo in {"between", "is"}:
+            return "Métodos não exercitados por B"
+        if metodo in {"toProperString", "reduce", "hashCode"}:
+            return "Asserção exata que a propriedade não faz"
+        if (
+            (classe == "Fraction" and (
+                (metodo == "getFraction" and linha in {214, 217, 220, 266})
+                or (metodo == "getReducedFraction" and linha == 300)
+            ))
+            or (classe == "Range" and metodo in {"isEndedBy", "isStartedBy"})
+            or (classe.startswith("CircularFifoQueue") and metodo in {"next", "remove"})
+        ):
+            return "Entradas inválidas, nulas ou uso indevido não gerados"
+        if classe == "Fraction" and (
+            metodo in {"addAndCheck", "mulAndCheck", "mulPosAndCheck", "subAndCheck",
+                       "addSub", "invert", "negate", "pow"}
+            or (metodo == "getFraction" and linha in {189, 229})
+            or (metodo == "getReducedFraction" and linha in {307, 308, 309, 312})
+        ):
+            return "Valores extremos fora do domínio gerado"
+    else:
+        if (
+            (classe == "MutableInt" and metodo in {"decrementAndGet", "getAndAdd"})
+            or (classe == "Range" and metodo == "isNaturalOrdering")
+            or (classe.startswith("CircularFifoQueue") and metodo in {"isFull", "maxSize"})
+        ):
+            return "Valores de retorno não verificados por A"
+        if (
+            (classe == "Range" and metodo in {"equals", "intersectionWith"})
+            or (classe.startswith("CircularFifoQueue") and metodo == "add")
+        ):
+            return "Combinações não enumeradas por A"
+        if classe.startswith("CircularFifoQueue") and metodo in {"size", "get"}:
+            return "Estado e índices do buffer circular"
+        if (
+            classe == "Fraction"
+            and ((metodo == "getFraction" and status_a == "NO_COVERAGE")
+                 or (metodo == "greatestCommonDivisor" and status_a == "TIMED_OUT"))
+        ):
+            return "Caminhos não cobertos ou com tempo esgotado em A"
+    raise ValueError(
+        f"Mutante exclusivo sem causa mapeada: {classe}.{metodo}:{linha} "
+        f"(morto por {morto_por}; A={status_a}; B={status_b})"
+    )
 
 
 def ler(caminho):
@@ -126,8 +192,17 @@ def main():
                 "classe": classe, "classe_mutada": v["classe"].rsplit(".", 1)[-1], "metodo": v["metodo"],
                 "linha": v["linha"], "operador": v["mutador"], "descricao": v["descricao"],
                 "morto_por": "A" if chave in ma else "B", "status_A": v["status"],
-                "status_B_s1": b[chave]["status"], "causa": "a classificar",
+                "status_B_s1": b[chave]["status"],
+                "causa": causa_exclusivo(
+                    v, "A" if chave in ma else "B", v["status"], b[chave]["status"]
+                ),
             })
+
+    causas_encontradas = Counter(row["causa"] for row in exclusivos)
+    if causas_encontradas != Counter(CAUSAS_TABELA_3):
+        raise SystemExit(
+            f"Contagens de causas não conferem com a Tabela 3: {causas_encontradas}"
+        )
 
     def gravar(nome, regs, campos):
         with open(os.path.join(DADOS, nome), "w", encoding="utf-8", newline="") as f:
@@ -196,6 +271,11 @@ def main():
     notas.append(f"\nSensibilidade (KILLED + TIMED_OUT), total: A {br(100 * tot['A_sens'] / T)}% | B s1 {br(100 * tot['B_sens'] / T)}%\n")
     notas.append("## C × (A ∪ B semente 1)\n")
     notas.append("\n".join(difs_c) + "\n" if difs_c else "Em todas as classes, os mortos de C são exatamente A ∪ B s1.\n")
+    notas.append("## Causas dos mutantes exclusivos (Tabela 3 do artigo)\n")
+    notas.append("| Causa | Mutantes |")
+    notas.append("|---|---:|")
+    for causa, quantidade in CAUSAS_TABELA_3.items():
+        notas.append(f"| {causa} | {causas_encontradas[causa]} |")
     with open(os.path.join(DADOS, "verificacoes.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(notas))
     print("\n".join(notas))

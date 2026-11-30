@@ -30,3 +30,17 @@ Sensibilidade (KILLED + TIMED_OUT), total: A 81,9% | B s1 74,2%
 ## C × (A ∪ B semente 1)
 
 - Fraction.greatestCommonDivisor:360 – MathMutator (Replaced integer division with multiplication): morto por A ou B s1, mas não por C. Status: A = TIMED_OUT, B s1 = KILLED, C = TIMED_OUT
+
+## Causas dos mutantes exclusivos (Tabela 3 do artigo)
+
+| Causa | Mutantes |
+|---|---:|
+| Valores extremos fora do domínio gerado | 22 |
+| Asserção exata que a propriedade não faz | 15 |
+| Entradas inválidas, nulas ou uso indevido não gerados | 11 |
+| Detectados por B apenas como TIMED_OUT | 7 |
+| Métodos não exercitados por B | 4 |
+| Valores de retorno não verificados por A | 6 |
+| Combinações não enumeradas por A | 5 |
+| Estado e índices do buffer circular | 4 |
+| Caminhos não cobertos ou com tempo esgotado em A | 2 |
